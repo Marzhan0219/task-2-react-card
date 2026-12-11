@@ -11,3 +11,5 @@ npm run build
 ```
 
 Для разработки Vite покажет адрес сайта в терминале.
+
+Исходное задание: [Muhadev-dev/task-2-react-card](https://github.com/Muhadev-dev/task-2-react-card).
